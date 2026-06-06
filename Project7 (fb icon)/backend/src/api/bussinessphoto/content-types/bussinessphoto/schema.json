@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "bussinessphotos",
+  "info": {
+    "singularName": "bussinessphoto",
+    "pluralName": "bussinessphotos",
+    "displayName": "bussinessphoto"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "photos": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

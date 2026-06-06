@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Root Config</title>
+
+     <!-- Import map overrides & injector -->
+    <script src="https://cdn.jsdelivr.net/npm/systemjs@6.14.2/dist/system.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/systemjs@6.14.2/dist/extras/amd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/systemjs@6.14.2/dist/extras/named-exports.min.js"></script>
+
+
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self' https: localhost:*;
+      script-src 'unsafe-inline' 'unsafe-eval' https: localhost:*;
+      connect-src https: localhost:* ws://localhost:*;
+      style-src 'unsafe-inline' https:;
+      object-src 'none';"
+    />
+
+
+    <!-- Shared dependencies -->
+    <script type="injector-importmap">
+      {
+        "imports": {
+          "single-spa": "https://cdn.jsdelivr.net/npm/single-spa@6.0.3/lib/es2015/esm/single-spa.min.js"
+        }
+      }
+    </script>
+    
+
+    <!-- ✅ Import map for your microfrontends -->
+    <script type="systemjs-importmap">
+      {
+        "imports": {
+          "@mfe/root-config": "http://localhost:9000/mfe-root-config.js",
+          "@mfe/nav": "http://localhost:9001/mfe-nav.js",
+          "@mfe/home": "http://localhost:9002/mfe-home.js",
+          "@mfe/about": "http://localhost:9003/mfe-about.js",
+          "single-spa": "https://cdn.jsdelivr.net/npm/single-spa@6.0.3/lib/es2015/esm/single-spa.min.js"
+        }
+      }
+      </script>
+
+
+   
+
+      <script>
+      System.import('@mfe/root-config')
+        .then(() => console.log('✅ Root config loaded'))
+        .catch(err => console.error('❌ Failed to load root-config:', err));
+      </script>
+
+
+    
+
+  </head>
+
+  <body>
+    <noscript>
+      You need to enable JavaScript to run this app.
+    </noscript>
+
+
+    <!-- Devtools overlay -->
+    <import-map-overrides-full
+      show-when-local-storage="devtools"
+      dev-libs
+    ></import-map-overrides-full>
+  </body>
+</html>

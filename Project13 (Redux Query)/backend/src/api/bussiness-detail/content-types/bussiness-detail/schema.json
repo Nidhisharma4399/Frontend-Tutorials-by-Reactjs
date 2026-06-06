@@ -1,0 +1,57 @@
+{
+  "kind": "collectionType",
+  "collectionName": "bussiness_details",
+  "info": {
+    "singularName": "bussiness-detail",
+    "pluralName": "bussiness-details",
+    "displayName": "BussinessDetail"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "bussinessname": {
+      "type": "text",
+      "required": true
+    },
+    "bussinesstiming": {
+      "type": "string",
+      "required": true
+    },
+    "bussinesscontact": {
+      "type": "string",
+      "required": true
+    },
+    "bussinessgstno": {
+      "type": "string",
+      "required": true
+    },
+    "bussinessaddress": {
+      "type": "text",
+      "required": true
+    },
+    "bussinesstype": {
+      "type": "text",
+      "required": true
+    },
+    "bussinessimage": {
+      "type": "text",
+      "required": true
+    },
+    "bussinessvideo": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "files",
+        "videos"
+      ]
+    },
+    "reviews": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::review.review",
+      "inversedBy": "bussiness_details"
+    }
+  }
+}

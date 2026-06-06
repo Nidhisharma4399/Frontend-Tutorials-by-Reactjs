@@ -1,0 +1,19 @@
+{
+  "kind": "collectionType",
+  "collectionName": "bussinesslistings",
+  "info": {
+    "singularName": "bussinesslisting",
+    "pluralName": "bussinesslistings",
+    "displayName": "BussinessListing"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

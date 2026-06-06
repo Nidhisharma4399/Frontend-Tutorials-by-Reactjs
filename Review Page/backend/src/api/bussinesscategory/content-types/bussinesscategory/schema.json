@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "bussinesscategories",
+  "info": {
+    "singularName": "bussinesscategory",
+    "pluralName": "bussinesscategories",
+    "displayName": "bussinesscategory"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "imgurl": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

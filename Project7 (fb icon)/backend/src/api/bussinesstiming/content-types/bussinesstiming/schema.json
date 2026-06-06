@@ -1,0 +1,14 @@
+{
+  "kind": "collectionType",
+  "collectionName": "bussinesstimings",
+  "info": {
+    "singularName": "bussinesstiming",
+    "pluralName": "bussinesstimings",
+    "displayName": "bussinesstiming"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

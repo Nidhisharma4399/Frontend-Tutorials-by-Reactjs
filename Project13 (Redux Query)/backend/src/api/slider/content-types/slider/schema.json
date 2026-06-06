@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sliders",
+  "info": {
+    "singularName": "slider",
+    "pluralName": "sliders",
+    "displayName": "Slider"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image1": {
+      "type": "text",
+      "required": true
+    },
+    "image2": {
+      "type": "text"
+    },
+    "image3": {
+      "type": "text"
+    },
+    "image4": {
+      "type": "text"
+    },
+    "image5": {
+      "type": "text"
+    },
+    "image6": {
+      "type": "text",
+      "required": true
+    },
+    "gridimage1": {
+      "type": "text",
+      "required": true
+    },
+    "gridimage2": {
+      "type": "text",
+      "required": true
+    },
+    "gridimage3": {
+      "type": "text",
+      "required": true
+    },
+    "gridimage4": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

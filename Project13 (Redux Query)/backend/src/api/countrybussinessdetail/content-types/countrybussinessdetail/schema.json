@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "countrybussinessdetails",
+  "info": {
+    "singularName": "countrybussinessdetail",
+    "pluralName": "countrybussinessdetails",
+    "displayName": "CountryBussinessDetail"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "timing": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "contact": {
+      "type": "string",
+      "required": true
+    },
+    "photos": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+.similar{
+  background-color: #BF9291;
+}
+.n_tbdr{
+  border: 2px dashed black;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+header{
+  height: 110px;
+}
+main{
+  min-height:380px;
+  background-color: #8FB5C0;
+}
+section{
+  background-color: #B48EBF;
+}
+footer{
+  height:80px;
+}

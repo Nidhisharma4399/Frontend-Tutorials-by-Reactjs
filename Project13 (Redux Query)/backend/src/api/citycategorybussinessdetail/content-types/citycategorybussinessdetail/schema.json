@@ -1,0 +1,14 @@
+{
+  "kind": "collectionType",
+  "collectionName": "citycategorybussinessdetails",
+  "info": {
+    "singularName": "citycategorybussinessdetail",
+    "pluralName": "citycategorybussinessdetails",
+    "displayName": "CityCategoryBussinessDetail"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {}
+}

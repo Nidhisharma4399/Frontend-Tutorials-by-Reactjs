@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_shared_sliders",
+  "info": {
+    "displayName": "Slider",
+    "icon": "address-book",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "justdialimage1": {
+      "type": "text",
+      "required": true
+    },
+    "justdialimage2": {
+      "type": "text",
+      "required": true
+    },
+    "justdialimage3": {
+      "type": "text",
+      "required": true
+    },
+    "justdialimage4": {
+      "type": "text"
+    },
+    "justdialimage5": {
+      "type": "text",
+      "required": true
+    },
+    "justdialimage6": {
+      "type": "text"
+    }
+  }
+}
